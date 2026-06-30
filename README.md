@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://cdn.dgamer.de/public/favicon.webp" alt="Profile Picture">
+    <img src="https://cdn.dgamer.de/public/favicon.webp" alt="Profile Picture" width="175">
     <h1>Project Name</h1>
     <p>Quick Description</a></p>
     <br> <br>
